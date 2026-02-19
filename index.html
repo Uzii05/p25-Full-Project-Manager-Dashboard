@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Manager Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>📊 Project  Manager Dashboard</h2>
+        <ul>
+            <li>Dashboard</li>
+            <li>Projects</li>
+            <li>Tasks</li>
+            <li>Reports</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <h1>Project Overview</h1>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card">
+                <h3>Total Projects</h3>
+                <p id="totalProjects">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completedProjects">0</p>
+            </div>
+
+            <div class="card">
+                <h3>In Progress</h3>
+                <p id="inProgressProjects">0</p>
+            </div>
+        </div>
+
+        <!-- Add Project -->
+        <div class="add-project">
+            <h2>Add New Project</h2>
+            <input type="text" id="projectName" placeholder="Project Name">
+            <input type="date" id="deadline">
+            <select id="status">
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
+            <button onclick="addProject()">Add Project</button>
+        </div>
+
+        <!-- Project List -->
+        <div class="project-list">
+            <h2>All Projects</h2>
+            <div id="projectsContainer"></div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
